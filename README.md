@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="src/resources/9ns-mark.svg" alt="9NS Logo" width="128" height="128">
+<img src="9ns-mark.svg" alt="9NS Logo" width="128" height="128">
 
 # 9NS
 
@@ -17,7 +17,7 @@
 </div>
 
 <div align="center">
-  <img src="docs/Main.png" alt="9NS main window with the Logs, DNS, and Settings sidebar and the DNS Servers table" width="900">
+  <img src="Main.png" alt="9NS main window with the Logs, DNS, and Settings sidebar and the DNS Servers table" width="900">
 </div>
 
 ## Overview
